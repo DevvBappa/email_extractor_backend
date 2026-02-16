@@ -1,0 +1,13 @@
+# Sensitive credentials (never commit these!)
+app_password.txt
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
